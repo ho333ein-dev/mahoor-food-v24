@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+ <defs><linearGradient id="g" x1="80" y1="40" x2="330" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#F2D38A"/><stop offset=".52" stop-color="#B8873C"/><stop offset="1" stop-color="#6D4A22"/></linearGradient></defs>
+ <g stroke="url(#g)" stroke-width="1.35" opacity=".88">
+  <circle cx="200" cy="200" r="166"/><circle cx="200" cy="200" r="151"/><circle cx="200" cy="200" r="126" stroke-dasharray="2 8"/>
+  <g id="petal"><path d="M200 48 C168 82 168 116 200 145 C232 116 232 82 200 48Z"/><path d="M200 61 C188 91 189 116 200 133 C211 116 212 91 200 61Z" opacity=".7"/></g>
+  <use href="#petal" transform="rotate(45 200 200)"/><use href="#petal" transform="rotate(90 200 200)"/><use href="#petal" transform="rotate(135 200 200)"/><use href="#petal" transform="rotate(180 200 200)"/><use href="#petal" transform="rotate(225 200 200)"/><use href="#petal" transform="rotate(270 200 200)"/><use href="#petal" transform="rotate(315 200 200)"/>
+  <path d="M200 118 C166 151 160 179 200 205 C240 179 234 151 200 118Z"/><path d="M200 118 C194 154 194 178 200 205 C206 178 206 154 200 118Z" opacity=".75"/>
+  <path d="M200 282 C166 249 160 221 200 195 C240 221 234 249 200 282Z"/><path d="M118 200 C151 166 179 160 205 200 C179 240 151 234 118 200Z"/><path d="M282 200 C249 166 221 160 195 200 C221 240 249 234 282 200Z"/>
+  <circle cx="200" cy="200" r="23"/><circle cx="200" cy="200" r="9" fill="url(#g)" stroke="none"/>
+ </g>
+</svg>

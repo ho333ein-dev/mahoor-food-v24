@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" fill="none">
+ <defs><linearGradient id="gold" x1="0" y1="0" x2="520" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#F6D99B"/><stop offset=".55" stop-color="#C69A53"/><stop offset="1" stop-color="#86602F"/></linearGradient></defs>
+ <g stroke="url(#gold)" stroke-width="1.25" opacity=".78">
+  <path d="M2 2H250 C250 2 255 45 300 45 C345 45 350 2 395 2 H518V125 C518 170 475 175 475 220 C475 265 518 270 518 315V358"/>
+  <path d="M2 18H234 C239 18 244 61 300 61 C356 61 361 18 402 18 H502V125 C502 165 459 180 459 220 C459 260 502 275 502 315V358" opacity=".7"/>
+  <path d="M0 42H190 C220 42 225 90 270 100 C316 110 345 80 370 42 H478V130 C478 165 440 185 440 220 C440 255 478 275 478 310V360" opacity=".5"/>
+  <path d="M14 2 C20 56 66 72 105 58 C144 44 150 5 205 3 M517 160 C464 165 448 205 463 245 C478 285 515 290 518 340"/>
+  <g transform="translate(300 45)"><path d="M0 -31C-18 -13-18 7 0 20C18 7 18-13 0-31Z"/><path d="M-31 0C-13-18 7-18 20 0C7 18-13 18-31 0Z"/><path d="M0 31C18 13 18-7 0-20C-18-7-18 13 0 31Z"/><path d="M31 0C13 18-7 18-20 0C-7-18 13-18 31 0Z"/><circle r="7"/></g>
+  <g transform="translate(475 220)"><path d="M0 -18C-11-6-11 6 0 18C11 6 11-6 0-18Z"/><path d="M-18 0C-6-11 6-11 18 0C6 11-6 11-18 0Z"/><circle r="4"/></g>
+  <path d="M55 2C65 35 91 48 126 42C161 36 168 12 177 2 M518 285C488 278 474 300 482 330" stroke-dasharray="2 6"/>
+ </g>
+</svg>

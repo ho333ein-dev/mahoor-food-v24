@@ -1,0 +1,53 @@
+/* Mahoor Food visual kit — lightweight CSS, no JS dependency.
+   Keep this file beside the ./assets directory when copying into public/mahoor-visual-kit/.
+*/
+:root {
+  --mahoor-navy: #071725;
+  --mahoor-navy-2: #0D2638;
+  --mahoor-gold: #D4AF6A;
+  --mahoor-gold-soft: #EAD39A;
+  --mahoor-sea: #2D738A;
+}
+
+/* Apply these classes to an absolutely positioned, aria-hidden decorative layer. */
+.mahoor-contour {
+  background: url('./assets/ornaments/topographic-contours.svg') center / cover no-repeat;
+  pointer-events: none;
+}
+.mahoor-ocean-lines {
+  background: url('./assets/ornaments/ocean-current-lines.svg') center / cover no-repeat;
+  pointer-events: none;
+}
+.mahoor-persian-corner {
+  background: url('./assets/ornaments/persian-corner-ornament.svg') top right / min(42vw, 520px) auto no-repeat;
+  pointer-events: none;
+}
+.mahoor-arch-frame {
+  background: url('./assets/ornaments/persian-arch-frame.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+.mahoor-global-map {
+  background: url('./assets/maps/global-trade-globe.svg') center / contain no-repeat;
+}
+.mahoor-world-routes {
+  background: url('./assets/maps/world-trade-routes.svg') center / contain no-repeat;
+}
+.mahoor-slow-drift {
+  animation: mahoor-drift 28s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+.mahoor-soft-glow {
+  animation: mahoor-glow 5s ease-in-out infinite;
+}
+@keyframes mahoor-drift {
+  from { transform: translate3d(-.35%, 0, 0); }
+  to { transform: translate3d(.35%, -.55%, 0); }
+}
+@keyframes mahoor-glow {
+  0%, 100% { opacity: .45; }
+  50% { opacity: .85; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mahoor-slow-drift, .mahoor-soft-glow { animation: none !important; }
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}

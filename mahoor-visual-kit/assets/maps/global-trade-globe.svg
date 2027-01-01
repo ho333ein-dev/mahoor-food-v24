@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" fill="none">
+ <style>
+  .route { animation: mahoor-svg-route-flow 18s linear infinite; }
+  .route-b { animation-duration: 22s; }
+  .route-c { animation-duration: 25s; }
+  @keyframes mahoor-svg-route-flow { to { stroke-dashoffset: -170; } }
+  @media (prefers-reduced-motion: reduce) { .route { animation: none !important; } }
+ </style>
+
+ <defs>
+  <radialGradient id="ocean"><stop stop-color="#153E58"/><stop offset="1" stop-color="#061522"/></radialGradient>
+  <linearGradient id="gold" x1="120" y1="60" x2="650" y2="460" gradientUnits="userSpaceOnUse"><stop stop-color="#F5D88C"/><stop offset="1" stop-color="#A87935"/></linearGradient>
+  <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#E7C477"/></marker>
+  <clipPath id="clip"><circle cx="380" cy="260" r="205"/></clipPath>
+ </defs>
+ <circle cx="380" cy="260" r="215" fill="url(#ocean)" stroke="url(#gold)" stroke-width="1.8"/>
+ <g clip-path="url(#clip)" stroke="#69A7BA" stroke-width="1" opacity=".34">
+  <ellipse cx="380" cy="260" rx="205" ry="75"/><ellipse cx="380" cy="260" rx="205" ry="145"/><ellipse cx="380" cy="260" rx="90" ry="205"/><ellipse cx="380" cy="260" rx="150" ry="205"/>
+  <path d="M175 260H585M195 175H565M195 345H565"/>
+ </g>
+ <g fill="#4A8190" opacity=".55" clip-path="url(#clip)">
+  <path d="M236 145L270 119L306 126L322 151L311 174L333 193L315 217L285 216L273 246L248 238L232 205L211 189Z"/>
+  <path d="M326 231L357 221L380 239L375 275L356 310L340 348L321 332L316 289Z"/>
+  <path d="M390 145L426 121L469 130L490 155L522 157L543 185L525 213L492 210L470 233L440 221L417 200L389 191Z"/>
+  <path d="M454 248L482 235L515 254L525 291L506 326L478 337L458 308Z"/>
+  <path d="M548 345L576 337L600 354L586 375L555 376Z"/>
+ </g>
+ <g stroke="url(#gold)" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)">
+  <path class="route route-a" d="M418 280Q390 145 300 144" stroke-dasharray="8 8"/>
+  <path class="route route-b" d="M418 280Q515 176 548 198" stroke-dasharray="8 8"/>
+  <path class="route route-c" d="M418 280Q490 362 515 345" stroke-dasharray="8 8"/>
+  <path class="route route-d" d="M418 280Q310 380 268 343" stroke-dasharray="8 8"/>
+ </g>
+ <g fill="#F2D48D" stroke="#061522" stroke-width="4">
+  <circle cx="418" cy="280" r="9"/><circle cx="300" cy="144" r="6"/><circle cx="548" cy="198" r="6"/><circle cx="515" cy="345" r="6"/><circle cx="268" cy="343" r="6"/>
+ </g>
+ <circle cx="418" cy="280" r="19" stroke="#F2D48D" opacity=".55"><animate attributeName="r" values="12;25;12" dur="3.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="3.5s" repeatCount="indefinite"/></circle>
+ <text x="432" y="304" fill="#F2D48D" font-size="13" font-family="Arial,sans-serif" letter-spacing="2">IRAN</text>
+ <g fill="#C9D6DB" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5" opacity=".75"><text x="267" y="126">EUROPE</text><text x="553" y="190">ASIA</text><text x="520" y="367">OCEANIA</text><text x="224" y="367">AFRICA</text></g>
+ <text x="380" y="505" text-anchor="middle" fill="#D8B66D" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">ILLUSTRATIVE GLOBAL REACH — NOT ROUTE OR CUSTOMER DATA</text>
+</svg>

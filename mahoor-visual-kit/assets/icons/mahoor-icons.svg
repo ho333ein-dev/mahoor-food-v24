@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+ <symbol id="icon-fish" viewBox="0 0 48 48"><path d="M5 24C14 12 29 11 39 24C29 37 14 36 5 24Z"/><path d="M5 24L1 14V34L5 24ZM20 19C23 21 23 27 20 29"/><circle cx="32" cy="21" r="1.6" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="icon-globe" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><path d="M5 24H43M24 5C14 14 14 34 24 43M24 5C34 14 34 34 24 43M8 14H40M8 34H40"/></symbol>
+ <symbol id="icon-shield" viewBox="0 0 48 48"><path d="M24 4L41 11V23C41 34 34 41 24 45C14 41 7 34 7 23V11L24 4Z"/><path d="M16 24L22 30L33 17"/></symbol>
+ <symbol id="icon-box" viewBox="0 0 48 48"><path d="M5 14L24 4L43 14V35L24 45L5 35V14Z"/><path d="M5 14L24 24L43 14M24 24V45M14 9L33 19"/></symbol>
+ <symbol id="icon-document" viewBox="0 0 48 48"><path d="M11 4H29L39 14V44H11V4Z"/><path d="M29 4V14H39M17 23H33M17 30H33M17 37H29"/></symbol>
+ <symbol id="icon-anchor" viewBox="0 0 48 48"><circle cx="24" cy="9" r="5"/><path d="M24 14V39M14 22H34M7 27C8 37 15 43 24 43S40 37 41 27M18 36L24 42L30 36"/></symbol>
+ <symbol id="icon-arrow-route" viewBox="0 0 48 48"><circle cx="9" cy="37" r="4"/><circle cx="39" cy="9" r="4"/><path d="M13 35C25 34 15 16 31 13L36 13M28 7L37 13L29 19"/></symbol>
+</svg>

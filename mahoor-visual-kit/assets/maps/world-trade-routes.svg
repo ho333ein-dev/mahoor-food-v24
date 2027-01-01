@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" fill="none">
+ <style>
+  .route { animation: mahoor-svg-route-flow 18s linear infinite; }
+  .route-b { animation-duration: 22s; }
+  .route-c { animation-duration: 25s; }
+  @keyframes mahoor-svg-route-flow { to { stroke-dashoffset: -170; } }
+  @media (prefers-reduced-motion: reduce) { .route { animation: none !important; } }
+ </style>
+
+ <defs>
+  <linearGradient id="line" x1="150" y1="100" x2="1000" y2="470" gradientUnits="userSpaceOnUse"><stop stop-color="#F2D38B"/><stop offset="1" stop-color="#9D7439"/></linearGradient>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#E8C77D"/></marker>
+  <radialGradient id="glow"><stop stop-color="#D8B66D" stop-opacity=".28"/><stop offset="1" stop-color="#D8B66D" stop-opacity="0"/></radialGradient>
+ </defs>
+ <ellipse cx="620" cy="290" rx="565" ry="250" fill="url(#glow)"/>
+ <g fill="#24495A" stroke="#6D9AA8" stroke-width="1.3" opacity=".78">
+  <path d="M92 144L143 105L205 102L247 129L287 133L303 165L273 195L244 203L225 235L197 226L183 195L145 186Z"/>
+  <path d="M250 244L285 254L309 295L299 341L275 390L253 438L230 421L223 367L207 324L219 278Z"/>
+  <path d="M452 135L493 110L552 121L590 149L637 150L661 179L642 208L599 211L569 235L531 214L498 186L456 180Z"/>
+  <path d="M551 230L589 222L627 245L636 292L609 337L574 361L548 321L532 275Z"/>
+  <path d="M660 347L700 339L733 362L720 389L675 393Z"/>
+  <path d="M755 145L803 122L848 138L873 166L910 172L924 204L894 223L860 210L834 234L794 215L764 185Z"/>
+  <path d="M867 270L906 260L938 285L940 321L915 348L882 333L858 300Z"/>
+  <path d="M1010 370L1052 350L1083 365L1073 393L1036 404Z"/>
+ </g>
+ <g stroke="url(#line)" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)">
+  <path class="route" d="M590 274Q486 105 405 156" stroke-dasharray="7 9"/>
+  <path class="route" d="M590 274Q692 108 791 181" stroke-dasharray="7 9"/>
+  <path class="route" d="M590 274Q724 343 907 308" stroke-dasharray="7 9"/>
+  <path class="route" d="M590 274Q460 378 296 352" stroke-dasharray="7 9"/>
+  <path class="route" d="M590 274Q760 460 1019 384" stroke-dasharray="7 9"/>
+ </g>
+ <g fill="#F3D48E" stroke="#0A1A27" stroke-width="5"><circle cx="590" cy="274" r="11"/><circle cx="405" cy="156" r="7"/><circle cx="791" cy="181" r="7"/><circle cx="907" cy="308" r="7"/><circle cx="296" cy="352" r="7"/><circle cx="1019" cy="384" r="7"/></g>
+ <circle cx="590" cy="274" r="28" stroke="#E5C47A"><animate attributeName="r" values="16;32;16" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0;.8" dur="4s" repeatCount="indefinite"/></circle>
+ <g fill="#F0D99F" font-family="Arial,sans-serif" font-size="14" letter-spacing="2"><text x="610" y="259">IRAN</text></g>
+ <text x="600" y="520" text-anchor="middle" fill="#B9CBD0" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">ILLUSTRATIVE CONNECTIONS — DO NOT PRESENT AS CONFIRMED EXPORT DESTINATIONS</text>
+</svg>
